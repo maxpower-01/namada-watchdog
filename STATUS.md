@@ -14,7 +14,7 @@
 | Palamar | 🔴 - | 🔴 - | 🔴 - |
 | StakeUp | 🔴 - | 🔴 - | 🔴 - |
 | Citizen Web3 | 🔴 - | 🔴 - | 🔴 - |
-| Stake&Relax 🦥 | 🔴 - | 🔴 - | 🔴 - |
+| Stake&Relax 🦥 | 🟢 6.6.1 | 🔴 - | 🔴 - |
 | CroutonDigital | 🔴 - | 🔴 - | 🔴 - |
 | EmberStake | 🔴 - | 🔴 - | 🔴 - |
 | Nodes.Guru | 🔴 - | 🔴 - | 🔴 - |

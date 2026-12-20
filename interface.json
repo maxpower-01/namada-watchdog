@@ -1,6 +1,6 @@
 {
-    "script_start_time": "2026-12-20T02:45:48.775173+00:00Z",
-    "script_end_time": "2026-12-20T02:54:34.679747+00:00Z",
+    "script_start_time": "2026-12-20T09:48:39.720355+00:00Z",
+    "script_end_time": "2026-12-20T09:57:56.475099+00:00Z",
     "latest_versions": {
         "interface": "1.33.2",
         "indexer": "4.1.3",
@@ -173,11 +173,30 @@
                     "team": "Stake&Relax \ud83e\udda5",
                     "discord": "manueldb2",
                     "url": "https://namadillo.stakeandrelax.net",
-                    "version": "n/a",
+                    "version": "6.6.1",
                     "settings": [
                         {
                             "service": "namada",
-                            "version": "n/a"
+                            "version": "201.0.12"
+                        },
+                        {
+                            "version": "0.37.16",
+                            "namada_version": "201.0.12",
+                            "service": "rpc",
+                            "url": "https://namada-rpc.stakeandrelax.net:443",
+                            "latest_block_height": "8517986"
+                        },
+                        {
+                            "version": "n/a",
+                            "service": "indexer",
+                            "url": "https://namada-indexer.stakeandrelax.net:443",
+                            "latest_block_height": "n/a"
+                        },
+                        {
+                            "version": "n/a",
+                            "service": "masp",
+                            "url": "https://namada-masp.stakeandrelax.net:443",
+                            "latest_block_height": "n/a"
                         }
                     ]
                 },
