@@ -1,18 +1,22 @@
 {
-  "script_start_time": "2026-12-22T04:45:53.038613+00:00Z",
-  "script_end_time": "2026-12-22T04:46:10.862921+00:00Z",
+  "script_start_time": "2026-12-23T03:56:45.874132+00:00Z",
+  "script_end_time": "2026-12-23T03:57:03.882235+00:00Z",
   "networks": {
     "namada": {
       "network": "namada",
-      "total_connections": 5,
-      "total_unique_ips": 5,
+      "total_connections": 6,
+      "total_unique_ips": 6,
       "ip_counts": [
+        [
+          "65.109.109.39",
+          1
+        ],
         [
           "95.216.245.181",
           1
         ],
         [
-          "65.109.109.39",
+          "50.21.173.87",
           1
         ],
         [
@@ -24,7 +28,7 @@
           1
         ],
         [
-          "54.171.58.158",
+          "3.255.163.116",
           1
         ]
       ]
