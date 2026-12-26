@@ -32,3 +32,21 @@
 | ValidatorVN | [https://namadillo.validatorvn.com](https://namadillo.validatorvn.com) | 🔴 - | 🔴 - | 🔴 - |
 | papadritta | [https://ui.papadritta.com](https://ui.papadritta.com) | 🔴 - | 🔴 - | 🔴 - |
 
+## 🏠🔥 Housefire (testnet)
+
+
+| Team | Namadillo | CometBFT | Indexer | MASP Indexer |
+|-|-|-|-|-|
+| Heliax | [https://app.testnet.namada.net](https://app.testnet.namada.net) | 🟢 0 | 🟢 0 | 🟢 0 |
+| EmberStake | [https://namadillo-housefire.emberstake.xyz](https://namadillo-housefire.emberstake.xyz) | 🟢 0 | 🟢 0 | 🟢 0 |
+| Sproutstake | [https://housefire-interface.sproutstake.space](https://housefire-interface.sproutstake.space) | 🟢 0 | 🟢 0 | 🟢 0 |
+| Citizen Web3 | [https://namadillo-housefire.citizenweb3.com](https://namadillo-housefire.citizenweb3.com) | 🟢 0 | 🟢 0 | 🟢 0 |
+| deNodes | [https://namadillo-housefire.denodes.xyz](https://namadillo-housefire.denodes.xyz) | 🟢 0 | 🟢 0 | 🟢 0 |
+| max-03 | [https://namadillo.housefire.max-03.xyz](https://namadillo.housefire.max-03.xyz) | 🟢 0 | 🟢 0 | 🟢 0 |
+| TuDudes | [https://interface.housefire.tududes.com](https://interface.housefire.tududes.com) | 🟢 0 | 🟢 0 | 🟢 0 |
+| MekongLabs | [https://namadillo-housefire.pwa.mekonglabs.xyz](https://namadillo-housefire.pwa.mekonglabs.xyz) | 🟢 0 | 🟢 0 | 🟢 0 |
+| papadritta | [https://housefire.ui.papadritta.com](https://housefire.ui.papadritta.com) | 🟢 0 | 🟢 0 | 🟢 0 |
+| Natsai | [https://interface.housefire.natsai.xyz](https://interface.housefire.natsai.xyz) | 🟢 0 | 🟢 0 | 🟢 0 |
+| laliola | [https://alpaca.cc0d3e0c033be-ui.laliola.com](https://alpaca.cc0d3e0c033be-ui.laliola.com) | 🟢 0 | 🟢 0 | 🟢 0 |
+| MELLIFERA | [https://namadillo-testnet.mellifera.network](https://namadillo-testnet.mellifera.network) | 🟢 0 | 🟢 0 | 🟢 0 |
+

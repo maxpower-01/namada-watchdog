@@ -4,33 +4,41 @@
 
 | Team | Namadillo | Indexer | MASP Indexer |
 |-|-|-|-|
-| Heliax | 🔴 - | 🔴 - | 🟡 1.4.7 |
-| 5ElementsNodes | 🔴 - | 🔴 - | 🔴 - |
+| Heliax | 🟢 6.6.1 | 🟡 4.1.0 | 🟡 1.4.7 |
+| TuDudes | 🔴 - | 🔴 - | 🔴 - |
+| 5ElementsNodes | 🟢 6.6.1 | 🔴 - | 🔴 - |
+| Hadesguard | 🔴 - | 🔴 - | 🔴 - |
+| Sproutstake | 🔴 - | 🔴 - | 🔴 - |
+| MELLIFERA | 🔴 - | 🔴 - | 🔴 - |
 | deNodes | 🔴 - | 🔴 - | 🔴 - |
-| Wavefive | 🔴 - | 🔴 - | 🔴 - |
 | Palamar | 🔴 - | 🔴 - | 🔴 - |
-| VallidatorVN | 🔴 - | 🔴 - | 🔴 - |
 | StakeUp | 🔴 - | 🔴 - | 🔴 - |
 | Citizen Web3 | 🔴 - | 🔴 - | 🔴 - |
-| Stake&Relax 🦥 | 🔴 - | 🔴 - | 🔴 - |
-| Sproutstake | 🔴 - | 🔴 - | 🔴 - |
+| Stake&Relax 🦥 | 🟢 6.6.1 | 🔴 - | 🔴 - |
 | CroutonDigital | 🔴 - | 🔴 - | 🔴 - |
-| Grand Valley | 🔴 - | 🔴 - | 🔴 - |
 | EmberStake | 🔴 - | 🔴 - | 🔴 - |
 | Nodes.Guru | 🔴 - | 🔴 - | 🔴 - |
 | shield-crypto | 🔴 - | 🔴 - | 🔴 - |
 | L0vd | 🔴 - | 🔴 - | 🔴 - |
 | Validatus | 🔴 - | 🔴 - | 🔴 - |
 | OriginStake | 🔴 - | 🔴 - | 🔴 - |
-| Architect Nodes | 🔴 - | 🔴 - | 🔴 - |
+| Grand Valley | 🔴 - | 🔴 - | 🔴 - |
 | MurphyNode | 🔴 - | 🔴 - | 🔴 - |
 | itrocket | 🔴 - | 🔴 - | 🔴 - |
-| TuDudes | 🔴 - | 🔴 - | 🔴 - |
-| MELLIFERA | 🔴 - | 🔴 - | 🔴 - |
-| Hadesguard | 🔴 - | 🔴 - | 🔴 - |
-| NODERS | 🔴 - | 🔴 - | 🔴 - |
-| papadritta | 🔴 - | 🔴 - | 🔴 - |
+| LoserBoy | 🔴 - | 🔴 - | 🔴 - |
+| MekongLabs | 🔴 - | 🔴 - | 🔴 - |
+| max-02 | 🔴 - | 🔴 - | 🔴 - |
+| ValidatorVN | 🔴 - | 🔴 - | 🔴 - |
+| papadritta | 🔴 - | 🟡 4.1.0 | 🔴 - |
 | Cosmic Validator | 🔴 - | 🔴 - | 🔴 - |
+| Wavefive | 🔴 - | 🔴 - | 🔴 - |
+| Mandragora | 🔴 - | 🔴 - | 🔴 - |
+| VallidatorVN | 🔴 - | 🔴 - | 🔴 - |
+| Architect Nodes | 🔴 - | 🔴 - | 🔴 - |
+| KonsorTech | 🔴 - | 🔴 - | 🔴 - |
+| P2P.org | 🔴 - | 🔴 - | 🔴 - |
+| Coverlet | 🔴 - | 🔴 - | 🔴 - |
+| NODERS | 🔴 - | 🔴 - | 🔴 - |
 
 ## 🏠🔥 Housefire (testnet)
 
